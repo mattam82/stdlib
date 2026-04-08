@@ -13,6 +13,7 @@
 From Stdlib Require Import Setoid.
 From Stdlib Require Import Ring.
 
+Unset Universe Polymorphism.
 (** Generic properties of ordered rings on a setoid equality *)
 
 Set Implicit Arguments.
